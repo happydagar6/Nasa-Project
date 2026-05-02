@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>NASA Picture of the Day</h1>
+    </header>
+
+    <main class="container">
+        <aside class="sidebar">
+            <div class="search-section">
+                <h2>Search By Date</h2>
+                <form id="search-form">
+                    <input type="text" id="search-input" required>
+                    <button type="submit">Search</button>
+                </form>
+            </div>
+
+            <!-- Search history section -->
+            <div class="history-section">
+                <h2>Search History</h2>
+                <ul id="search-history">
+                    <!-- Search history items will be dynamically added here -->
+                </ul>
+            </div>
+        </aside>
+
+        <!-- Image section -->
+         <section class="content">
+            <div id="current-image-container">
+                <p>Loading image...</p>
+            </div>
+         </section>
+    </main>
+
+<script src="script.js"></script>
+</body>
+</html>
